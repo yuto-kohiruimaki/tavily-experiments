@@ -1,0 +1,5 @@
+.venv
+.ropeproject
+.env
+
+tavily_outputs
